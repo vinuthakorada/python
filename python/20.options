@@ -1,0 +1,8 @@
+choices = ["red", "blue", "green", "yellow"]
+
+selected = input("Enter a color: ")
+
+if selected in choices:
+    print("Selected option belongs to given choices")
+else:
+    print("Selected option does not belong to given choices")

@@ -1,0 +1,6 @@
+salary = int(input("Enter salary: "))
+experience = int(input("enter experience: "))
+if salary > 50000 or experience > 2:
+    print("satisfy requirement")
+else:
+    print(" does not satisfy requirement")

@@ -1,0 +1,6 @@
+remaining_days = int(input("enter days: "))
+percentage = float(input("enter percentage: "))
+if remaining_days < 10 and percentage < 70:
+   print('project is meeting the deadline condition')
+else:
+   print('project is not meeting the deadline condition')

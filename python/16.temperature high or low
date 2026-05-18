@@ -1,0 +1,7 @@
+temp = int(input("enter the temperature: "))
+if temp>100:
+    print('high temperature')
+elif temp<50:
+    print('low temperature')
+else:
+    print('within range')

@@ -1,0 +1,6 @@
+option = input("enter an option :")
+if option.upper() != "A" and option.upper() != "B" and option.upper() != "C":
+    print("the option is not allowed")
+else:
+    print("the option is allowed")
+    

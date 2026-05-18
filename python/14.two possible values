@@ -1,0 +1,5 @@
+x = input("enter the category: ")
+if x ==  'shopping' or x =='eating':
+    print('matched')
+else:
+    print('not matched')

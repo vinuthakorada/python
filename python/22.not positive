@@ -1,0 +1,5 @@
+num = int(input("Enter a number: "))
+if not (num < 0):
+    print("Number is not positive")
+else:
+    print("Number is positive")

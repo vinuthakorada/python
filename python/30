@@ -1,0 +1,5 @@
+marks = int(input("enter your marks:"))
+if marks != 35:
+    print("the marks are not passing marks")
+else:
+    print("the marks are passing marks")

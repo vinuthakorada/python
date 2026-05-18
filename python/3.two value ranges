@@ -1,0 +1,7 @@
+x = int(input("enter the value: "))
+if x>10 and x<500:
+    print('number lies between 10 and 500')
+else:
+    print('number does not lie between 10 and 500')
+    #we may use if x in range(10,501) to solve this question 
+    #here it should be 501 because it is excluded that means 501 cant be taken

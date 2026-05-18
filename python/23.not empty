@@ -1,0 +1,5 @@
+value = input("enter a value:")
+if value.strip() != "":
+    print("the value is not empty ")
+else:
+    print("the value is empty")

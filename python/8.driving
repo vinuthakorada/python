@@ -1,0 +1,6 @@
+age = int(input("enter age: "))
+license = input("enter license availability: ")
+if age >18 and license == "yes":
+    print('eligible for driving')
+else:
+    print('not eligible for driving')

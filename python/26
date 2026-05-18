@@ -1,0 +1,6 @@
+project_status = input("enter project status (completed/in progress):")
+if project_status.lower() != "completed":
+    print("the project is not completed")
+else:
+    print("the project is completed")
+    

@@ -1,0 +1,12 @@
+```python
+role = input("Enter role: ")
+
+if role == "admin":
+    print("Role is admin")
+
+elif role == "manager":
+    print("Role is manager")
+
+else:
+    print("Invalid role")
+```

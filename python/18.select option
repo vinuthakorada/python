@@ -1,0 +1,5 @@
+option = input("enter an option (X, Y, Z):")
+if option.upper() == "X" or option.upper() == "Y" or option.upper() == "Z":
+    print("valid option")
+else:
+    print("invalid option")

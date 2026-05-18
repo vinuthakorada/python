@@ -1,0 +1,5 @@
+temperature = int(input("enter temperature: "))
+if temperature >20 and temperature < 50:
+    print('temperature is within range')
+else:
+    print('temperature is not within range')

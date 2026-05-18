@@ -1,0 +1,5 @@
+username = input("enter your username:")
+if username.lower() != "admin":
+    print(" you are not an admin")
+else:
+    print("you are an admin")

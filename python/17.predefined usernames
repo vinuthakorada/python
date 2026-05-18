@@ -1,0 +1,7 @@
+names = ["admin", "vinnu", "user123"]
+username = input("Enter username: ")
+if username in names:
+    print("Username matched")
+else:
+    print("Username not matched")
+    #we can also use or operator but when maany values r present bettter to use a list

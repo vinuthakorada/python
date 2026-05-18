@@ -1,0 +1,6 @@
+attendace = int(input("enter attendace: "))
+marks = int(input("enter marks: "))
+if attendace >=75 and marks >=40:
+    print('eligible to write exam')
+else:
+    print('not eligible to write exam')

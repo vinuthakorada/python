@@ -1,0 +1,5 @@
+employee_status = input("enter employee status (active/inactive):")
+if employee_status.lower() != "active":
+    print("the employee is not active")
+else:
+    print("the employee is active")
