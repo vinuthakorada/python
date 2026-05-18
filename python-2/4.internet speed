@@ -1,0 +1,10 @@
+speed = float(input('enter speed: '))
+data = float(input('enter data: '))
+days = int(input('enter days:'))
+if speed >100 and data >500 and days >20:
+    print('premium plan')
+elif  speed >50 and data >250 and days >10:
+    print('standard plan')
+else:
+    print('basic plan')                 
+                    

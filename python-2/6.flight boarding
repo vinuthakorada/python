@@ -1,0 +1,7 @@
+ticket  = input("enter ticket availability: ")
+passport = input("enter passport availability: ")
+luggage = int(input("enter luggage: "))
+if ticket == "yes" and passport == "yes" and luggage < 20:
+    print('boarding allowed')
+else:
+    print('not allowed')

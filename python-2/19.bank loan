@@ -1,0 +1,9 @@
+salary = int(input("Enter Salary : "))
+creditscore = int(input("Enter Credit Score : "))
+experience = int(input("Enter Experience : "))
+if salary > 50000 and creditscore > 750 and experience > 3:
+ print("Loan Approved")
+elif salary > 25000 and creditscore > 500:
+ print("Loan Under Review")
+else:
+ print("Loan Rejected")

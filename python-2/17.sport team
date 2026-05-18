@@ -1,0 +1,9 @@
+speed = int(input("Enter Speed  : "))
+fitness = int(input("Enter Fitness  : "))
+discipline = int(input("Enter Discipline Score : "))
+if speed > 80 and fitness > 80 and discipline > 80:
+ print("Selected")
+elif speed > 50 and fitness > 50:
+ print("Waiting List")
+else:
+ print("Rejected")

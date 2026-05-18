@@ -1,0 +1,9 @@
+maths = int(input("enter mathsmarks: "))
+science = int(input("enter sciencemarks: "))
+english = int(input("enter english: "))
+if maths >=75 and science >=75 and english >=75:
+    print('distinction')
+elif maths >=35 and science >=35 and english >=35:
+    print('good')
+else:
+    print('fail')

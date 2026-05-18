@@ -1,0 +1,10 @@
+sub1 = int(input("Enter sub1 marks : "))
+sub2 = int(input("Enter sub2 markss : "))
+sub3 = int(input("Enter sub3 marks : "))
+total = sub1 + sub2 + sub3
+if total >=270:
+    print("topper")
+elif total >=180:
+    print("average")
+else:
+    print("need improvement")

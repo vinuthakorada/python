@@ -1,0 +1,9 @@
+age = int(input("enter age: "))
+weight = int(input("enter weight: "))
+height = float(input("enter height: "))
+if age >18 and weight >50 and height > 5.5:
+    print('fitness category A')
+elif age > 18 and weight > 30 and height > 5:
+    print('fitness category B')
+else:
+    print('basic category')

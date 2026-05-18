@@ -1,0 +1,9 @@
+temperature = float(input("Enter Temperature : "))
+wind = int(input("Enter Wind Speed : "))
+rain = input("Is Raining : ")
+if temperature > 40 and wind > 50 and rain == "no":
+ print("Heat Alert")
+elif rain == "yes" and wind > 60:
+ print("Storm Alert")
+else:
+ print("Normal Weather")

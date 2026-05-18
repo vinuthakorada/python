@@ -1,0 +1,8 @@
+degree = input('enter degree availability: ')
+experience = float(input('enter experience: '))
+age = int(input('enter age:'))
+if degree == 'yes' and experience >=2 and age >21:
+    print('eligibile')
+
+else:
+    print('no')   

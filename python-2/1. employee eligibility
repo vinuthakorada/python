@@ -1,0 +1,7 @@
+age = int(input("enter age: "))
+experience = int(input("enter experience: "))
+salary = int(input("enter salary: "))
+if age >25 and experience >5 and salary >50000:
+    print('eligible for promotion')
+else:
+    print('not eligible')

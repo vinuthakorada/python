@@ -1,0 +1,7 @@
+idcard = input("ID Card Available : ")
+fingerprint = input("Fingerprint access : ")
+accesslevel = int(input("Enter Access Level : "))
+if idcard == "yes" and fingerprint == "yes" and accesslevel > 5:
+ print("Access Granted")
+else:
+ print("Access Restricted")

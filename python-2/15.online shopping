@@ -1,0 +1,9 @@
+amount = int(input("enter amount: "))
+coupon = input("enter coupon: ")
+membership= input("enter membership: ")
+if amount >=999 and coupon == "yes" and membership == "yes":
+    print('max discount')
+elif amount >=499 and coupon == "yes" and membership == "no":
+    print('med discoubt')
+else:
+    print('no idscount')

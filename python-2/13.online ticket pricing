@@ -1,0 +1,9 @@
+age = int(input("Enter Age : "))
+day = input("Enter Day : ")
+member = input("enter membership : ")
+if age < 18 and day == "Sunday" and member == "yes" :
+ print("50% Discount")
+elif member == "yes":
+ print("25% Discount")
+else:
+ print("No Discount")

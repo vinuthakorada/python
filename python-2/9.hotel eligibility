@@ -1,0 +1,9 @@
+rooms = int(input("Enter Number of Rooms : "))
+days = int(input("Enter Number of Days : "))
+budget = int(input("Enter Budget : "))
+if rooms >= 2 and days >= 3 and budget > 50000:
+ print("Luxury Booking")
+elif rooms >= 1 and budget > 20000:
+ print("Standard Booking")
+else:
+ print("Budget Booking")

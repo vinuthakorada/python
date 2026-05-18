@@ -1,0 +1,9 @@
+helmet = input("enter helmet: ")
+license = input("enter license: ")
+speed = int(input("enter speed: "))
+if helmet == "yes" and license == "yes" and speed <60:
+    print('no fine')
+elif speed >60:
+    print('fine')
+else:
+    print('heavy fine')

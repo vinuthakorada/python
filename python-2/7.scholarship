@@ -1,0 +1,9 @@
+rooms = input('enter rooms: ')
+days = float(input('enter days: '))
+budget = int(input('enter budget:'))
+if rooms >2  and days >=3 and budget >50000:
+    print('luxury booking')
+elif rooms >=1  and days >1 and budget >20000:
+    print('standard')
+else:
+    print('budget booking')   

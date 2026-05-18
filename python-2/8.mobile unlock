@@ -1,0 +1,7 @@
+pin  = int(input("enter pin: "))
+face = input("enter face: ")
+fingerprint = input("enter fingerprint: ")
+if pin == 12345 and face == "yes" and fingerprint == "yes":
+    print('mobile unlocked')
+else:
+    print('access denied')
